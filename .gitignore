@@ -1,0 +1,18 @@
+# Build artifacts, downloaded ROMs, and personal device backups
+# NEVER commit device backups (contains IMEI / EFS / modemst1 / modemst2)!
+stock_backup/
+backup/
+images/*.img
+images/*.img.xz
+images/*.bin
+work/
+roms/
+apps/*.apk
+tools/
+*.zip
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
